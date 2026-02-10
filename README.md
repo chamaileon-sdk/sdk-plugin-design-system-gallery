@@ -114,6 +114,7 @@ Example API call on SDK Playground:
 GET `${externalElementsBackendBaseUrl}/mdiIcons/filled/3k_plus/343/%231762C5.png`
 ```
 
+More info about API usage can be found [**here.**](https://chamaileon.io/sdk/v2/docs/email-editor/#icons-apis)
 
 Screenshot of an example Icons API usage on SDK Playground:
 
